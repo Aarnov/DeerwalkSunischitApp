@@ -1,0 +1,1 @@
+export const GOOGLE_MAPS_APIKEY="your_api_key_here";
