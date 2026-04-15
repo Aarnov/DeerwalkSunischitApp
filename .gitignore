@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.expo/
+dist/
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Firebase & Secrets
+# (If you have a separate file for keys, add it here)
+config.js 
+env.js
+.env.local
+
+# Native builds (Android/iOS)
+android/
+ios/
+*.jks
+*.p12
+*.key
+*.mobileprovision
+
+# OS files
+.DS_Store
+Thumbs.db
